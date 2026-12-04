@@ -1,0 +1,14 @@
+/target
+**/node_modules
+**/dist
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+/data/
+.taste-skill
+/.reference
+.DS_Store
